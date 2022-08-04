@@ -40,10 +40,10 @@ flowchart TD
     same2 --> pres[Present]
     prev2 --> pft[Perfect]
 
-    classDef plainwhite fill:#ffffff;
-    classDef query fill:#fed8b1;
-    classDef mood fill:#e6ffe3;
-    classDef tense fill:#dfbbfb;
+    classDef plainwhite fill:#ffffff,stroke:#000000;
+    classDef query fill:#fed8b1,stroke:#000000;
+    classDef mood fill:#e6ffe3,stroke:#000000;
+    classDef tense fill:#dfbbfb,stroke:#000000;
 
 
     class k1 mood;
