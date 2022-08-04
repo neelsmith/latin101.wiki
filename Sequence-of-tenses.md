@@ -1,7 +1,8 @@
 # Sequence of tenses in Latin
 
+If you're composing Latin, read this flow chart from top to bottom to figure what combination of tense and mood you need.
 
-
+If you're reading Latin, you can read from bottom to top to analyze why you find a particular combination of tense and mood.
 
 ```mermaid
 flowchart TD
