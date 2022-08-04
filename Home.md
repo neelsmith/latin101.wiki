@@ -4,7 +4,7 @@
 ```mermaid
 flowchart TD
 
-    root[Temporal clause] --> Q1{Time or circumstance?}
+    root[Temporal clause] --> Q1{Time<br/> or<br/> circumstance?}
     Q1 --> circumstancial[/Circumstance/]
     Q1 --> temporal[/Time/]
 
